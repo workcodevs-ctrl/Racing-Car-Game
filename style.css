@@ -1,0 +1,248 @@
+body {
+  margin: 0;
+  background: #111;
+  font-family: Arial;
+  color: white;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* GAME */
+#game {
+  width: 90vw;
+  max-width: 600px;
+  height: 80vh;
+  background: linear-gradient(#555, #333);
+  border: 5px solid white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* MONEY */
+#money {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 20px;
+  z-index: 10;
+}
+
+/* ROAD LINES */
+.line {
+  width: 20px;
+  height: 140px;
+  background: white;
+  position: absolute;
+  animation: move 1s linear infinite;
+}
+
+.line1 {
+  left: 30%;
+}
+
+.line2 {
+  left: 70%;
+  animation-delay: 0.5s;
+}
+
+@keyframes move {
+  from {
+    top: -150px;
+  }
+
+  to {
+    top: 800px;
+  }
+}
+
+/* PLAYER CAR */
+#car {
+  width: 80px;
+  height: 140px;
+  background: cyan;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 15px;
+}
+
+/* PLAYER PARTS */
+.window {
+  width: 50px;
+  height: 25px;
+  background: #87CEEB;
+  position: absolute;
+  left: 15px;
+  border-radius: 5px;
+}
+
+.front-window {
+  top: 15px;
+}
+
+.back-window {
+  top: 50px;
+}
+
+.wheel {
+  width: 14px;
+  height: 28px;
+  background: black;
+  position: absolute;
+  border-radius: 5px;
+}
+
+.w1 {
+  left: -7px;
+  top: 15px;
+}
+
+.w2 {
+  right: -7px;
+  top: 15px;
+}
+
+.w3 {
+  left: -7px;
+  bottom: 15px;
+}
+
+.w4 {
+  right: -7px;
+  bottom: 15px;
+}
+
+.door {
+  width: 6px;
+  height: 45px;
+  background: rgba(0, 0, 0, 0.3);
+  position: absolute;
+  top: 45px;
+  left: 37px;
+}
+
+/* ENEMY CAR */
+.enemy {
+  width: 80px;
+  height: 140px;
+  background: red;
+  position: absolute;
+  border-radius: 15px;
+}
+
+/* ENEMY WINDOWS */
+.enemy-window {
+  width: 45px;
+  height: 22px;
+  background: #87CEEB;
+  position: absolute;
+  left: 17px;
+  border-radius: 4px;
+}
+
+.enemy-window.front-window {
+  top: 15px;
+}
+
+.enemy-window.back-window {
+  top: 45px;
+}
+
+/* ENEMY WHEELS */
+.enemy-wheel {
+  width: 14px;
+  height: 28px;
+  background: black;
+  position: absolute;
+  border-radius: 5px;
+}
+
+.enemy-wheel.w1 {
+  left: -7px;
+  top: 15px;
+}
+
+.enemy-wheel.w2 {
+  right: -7px;
+  top: 15px;
+}
+
+.enemy-wheel.w3 {
+  left: -7px;
+  bottom: 15px;
+}
+
+.enemy-wheel.w4 {
+  right: -7px;
+  bottom: 15px;
+}
+
+/* ENEMY DOOR */
+.enemy-door {
+  width: 6px;
+  height: 45px;
+  background: rgba(0, 0, 0, 0.3);
+  position: absolute;
+  top: 45px;
+  left: 37px;
+}
+
+/* COIN */
+.coin {
+  width: 20px;
+  height: 20px;
+  background: limegreen;
+  border-radius: 50%;
+  position: absolute;
+  border: 2px solid darkgreen;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+/* START SCREEN */
+#start-screen {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(#111, #333);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#start-btn {
+  padding: 15px 30px;
+  font-size: 22px;
+  background: limegreen;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* MOBILE CONTROLS */
+#controls {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+#controls button {
+  width: 80px;
+  height: 80px;
+  font-size: 30px;
+  border-radius: 20px;
+  border: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}

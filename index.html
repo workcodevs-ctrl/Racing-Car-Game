@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Racing Car Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- START SCREEN -->
+  <div id="start-screen">
+    <h1>🚗 Racing Car Game</h1>
+
+    <div id="how-to-play">
+      <h3>How to Play</h3>
+      <p>⬅️ ➡️ Move car</p>
+      <p>💚 Collect money</p>
+      <p>🚗 Avoid red cars</p>
+      <p>💥 Don’t crash</p>
+    </div>
+
+    <button id="start-btn">PLAY</button>
+  </div>
+
+  <!-- GAME -->
+  <div id="game">
+    <div id="money">Money: 0</div>
+
+    <div class="line line1"></div>
+    <div class="line line2"></div>
+
+    <!-- PLAYER CAR -->
+    <div id="car">
+      <div class="window front-window"></div>
+      <div class="window back-window"></div>
+
+      <div class="wheel w1"></div>
+      <div class="wheel w2"></div>
+      <div class="wheel w3"></div>
+      <div class="wheel w4"></div>
+
+      <div class="door"></div>
+    </div>
+  </div>
+
+  <!-- MOBILE CONTROLS -->
+  <div id="controls">
+    <button id="left">⬅️</button>
+    <button id="right">➡️</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
